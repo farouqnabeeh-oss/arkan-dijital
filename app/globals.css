@@ -1,0 +1,208 @@
+@import "tailwindcss";
+
+/* ── DARK MODE ONLY — permanent dark theme ── */
+:root {
+  --background: #090D1A;
+  --foreground: #F8FAFC;
+  --card: #0F172A;
+  --accent: #D4AF37;
+  --accent-hover: #F3E5AB;
+  --border: rgba(212, 175, 55, 0.15);
+  --glow-color: rgba(212, 175, 55, 0.2);
+}
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-border-gold: var(--border);
+  --color-glow: var(--glow-color);
+
+  --font-cairo: var(--font-cairo), sans-serif;
+  --font-poppins: var(--font-poppins), sans-serif;
+
+  --shadow-gold: 0 4px 20px -2px rgba(212, 175, 55, 0.15);
+  --shadow-gold-lg: 0 10px 30px -4px rgba(212, 175, 55, 0.25);
+  --shadow-glass: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+/* Custom CSS Utility Classes */
+.bg-bg {
+  background-color: var(--background);
+}
+
+.text-fg {
+  color: var(--foreground);
+}
+
+.bg-card {
+  background-color: var(--card);
+}
+
+.border-accent {
+  border-color: var(--accent);
+}
+
+.shadow-gold {
+  box-shadow: var(--shadow-gold);
+}
+
+.shadow-glass {
+  box-shadow: var(--shadow-glass);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-poppins), var(--font-cairo), sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 55, 0.3);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 55, 0.6);
+}
+
+/* Gold gradient text */
+.text-gold-gradient {
+  background: linear-gradient(135deg, #D4AF37 0%, #F3E5AB 50%, #D4AF37 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Gold gradient background */
+.bg-gold-gradient {
+  background: linear-gradient(135deg, #D4AF37 0%, #F3E5AB 50%, #D4AF37 100%);
+}
+
+/* Glass panel */
+.glass-panel {
+  background: rgba(15, 23, 42, 0.7);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(212, 175, 55, 0.15);
+}
+
+/* Gold glow hover */
+.gold-glow-hover:hover {
+  box-shadow: 0 0 25px rgba(212, 175, 55, 0.35);
+  transition: box-shadow 0.3s ease;
+}
+
+/* RTL layout helpers */
+[dir="rtl"] {
+  font-family: var(--font-cairo), var(--font-poppins), sans-serif;
+}
+
+/* ── Comprehensive RTL Fixes ── */
+
+/* Flip border-left to border-right in RTL for section headings */
+[dir="rtl"] .border-l-2 {
+  border-left-width: 0;
+  border-right-width: 2px;
+}
+
+[dir="rtl"] .border-l-4 {
+  border-left-width: 0;
+  border-right-width: 4px;
+}
+
+/* Flip padding-left to padding-right in RTL for blockquotes/headings */
+[dir="rtl"] blockquote.border-l-4 {
+  border-left-width: 0;
+  border-right-width: 4px;
+  padding-left: 0;
+  padding-right: 1.5rem;
+}
+
+/* Fix the stats divider direction in RTL */
+[dir="rtl"] .divide-x> :not(:first-child) {
+  border-left-width: 0;
+  border-right-width: 1px;
+}
+
+[dir="rtl"] .divide-x> :first-child {
+  border-right-width: 0;
+}
+
+/* Select dropdown arrow positioning for RTL */
+[dir="rtl"] select {
+  padding-right: 1.25rem;
+  padding-left: 2.5rem;
+  background-position: left 0.75rem center;
+}
+
+/* Fix select chevron position in RTL */
+[dir="rtl"] .absolute.inset-y-0.right-3 {
+  right: auto;
+  left: 0.75rem;
+}
+
+/* Ensure newsletter form and inputs align properly */
+[dir="rtl"] input,
+[dir="rtl"] textarea,
+[dir="rtl"] select {
+  text-align: right;
+}
+
+/* LTR-only elements inside RTL context (like emails, phone numbers) */
+[dir="rtl"] input[type="email"],
+[dir="rtl"] input[type="tel"],
+[dir="rtl"] input[type="url"],
+[dir="rtl"] input[type="number"] {
+  direction: ltr;
+  text-align: right;
+}
+
+/* Fix margin/padding logical properties for RTL */
+[dir="rtl"] .ml-auto {
+  margin-left: 0;
+  margin-right: auto;
+}
+
+[dir="rtl"] .mr-auto {
+  margin-right: 0;
+  margin-left: auto;
+}
+
+[dir="rtl"] .lg\:ml-auto {
+  margin-left: 0;
+  margin-right: auto;
+}
+
+/* Flip pl- to pr- for headings with left borders in RTL */
+[dir="rtl"] .pl-3 {
+  padding-left: 0;
+  padding-right: 0.75rem;
+}
+
+[dir="rtl"] .pl-6 {
+  padding-left: 0;
+  padding-right: 1.5rem;
+}
+
+[dir="rtl"] .ml-2 {
+  margin-left: 0;
+  margin-right: 0.5rem;
+}
