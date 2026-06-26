@@ -20,74 +20,74 @@ export const ARABIC_PACKAGES: Record<string, {
     name: "باقة البداية للإعلانات",
     description: "مناسبة للمشاريع الصغيرة والراغبين في تجربة الإعلانات الممولة.",
     features: [
-      "إنشاء وإعداد الحملة الإعلانية بالكامل",
-      "تصميم إعلان احترافي واحد",
-      "كتابة محتوى تسويقي إعلاني جذاب ومؤثر",
-      "استهداف دقيق جداً (المدينة، الدولة، العمر، الجنس، الاهتمامات)",
-      "متابعة مستمرة لأداء الحملة الإعلانية",
-      "تقرير ملخص ومختصر للنتائج بعد انتهاء الإعلان"
+      "إنشاء وإعداد الحملة الإعلانية",
+      "تصميم إعلان احترافي",
+      "كتابة محتوى إعلاني جذاب",
+      "استهداف دقيق حسب: المدينة أو الدولة، العمر، الجنس، الاهتمامات",
+      "متابعة أداء الحملة",
+      "تقرير مختصر بعد انتهاء الإعلان"
     ],
     ctaText: "ابدأ بباقة البداية"
   },
   "Growth Ads": {
     name: "باقة النمو للإعلانات",
-    description: "لزيادة الوصول وتحقيق تفاعل أكبر مع الجمهور المستهدف وتوسيع المبيعات.",
+    description: "لزيادة الوصول وتحقيق تفاعل أكبر مع الجمهور المستهدف.",
     features: [
-      "إدارة احترافية للحملة الإعلانية بالكامل",
-      "تصميم إعلان احترافي مبتكر وجذاب",
-      "كتابة نسخة إعلانية تسويقية احترافية",
-      "استهداف دقيق ومتقدم للجمهور المهتم فعلياً",
-      "تحسين أداء الحملة الإعلانية أثناء التشغيل لتقليل التكلفة",
-      "متابعة مستمرة للنتائج بشكل دوري",
-      "تقرير أداء تفصيلي مع توصيات علمية للتحسين"
+      "إدارة احترافية للحملة",
+      "تصميم إعلان احترافي",
+      "كتابة نسخة إعلانية احترافية",
+      "استهداف دقيق ومتقدم",
+      "تحسين الحملة أثناء التشغيل",
+      "متابعة النتائج بشكل دوري",
+      "تقرير أداء مع توصيات للتحسين"
     ],
     ctaText: "اختر باقة النمو"
   },
   "Pro Ads": {
     name: "باقة الاحتراف للإعلانات",
-    description: "للشركات والمتاجر التي تبحث عن نتائج أفضل وتحقيق مبيعات وزيادة عملاء.",
+    description: "للشركات والمتاجر التي تبحث عن نتائج أفضل وزيادة العملاء.",
     features: [
-      "إدارة حملة إعلانية احترافية متكاملة طوال فترة الحملة",
-      "تصاميم إعلانية مميزة تناسب علامتك التجارية",
-      "كتابة محتوى تسويقي احترافي لحث الجمهور على الشراء",
-      "استهداف متقدم وشامل حسب الاهتمامات والسلوكيات الرقمية",
-      "إعادة استهداف العملاء المحتملين الذين تفاعلوا سابقاً (Retargeting)",
-      "تحسين الحملة الإعلانية ومراقبتها بشكل يومي ومستمر",
-      "تحليل دقيق ومفصل للنتائج ومؤشرات الأداء",
-      "تقرير احترافي متكامل مع نصائح تطويرية"
+      "إدارة حملة احترافية كاملة",
+      "تصميمات إعلانية مميزة",
+      "كتابة محتوى تسويقي احترافي",
+      "استهداف متقدم حسب الاهتمامات والسلوك",
+      "إعادة استهداف العملاء المحتملين (عند توفر البيانات)",
+      "تحسين الحملة بشكل مستمر",
+      "تحليل النتائج",
+      "تقرير احترافي شامل"
     ],
     ctaText: "اختر باقة الاحتراف"
   },
   "Gold Ads": {
     name: "الباقة الذهبية للإعلانات",
-    description: "حل متكامل لإدارة الحملات الإعلانية المتعددة وتحقيق أفضل أداء وعائد استثماري.",
+    description: "حل متكامل لإدارة الحملات الإعلانية وتحقيق أفضل أداء.",
     features: [
-      "إدارة كاملة واحترافية للحملة الإعلانية والإنفاق",
-      "إنشاء أكثر من إعلان واختبار الأداء والمقارنة بينها (A/B Testing)",
-      "تصميمات احترافية متعددة ومبتكرة للإعلانات",
-      "كتابة محتوى تسويقي وإعلاني عالي التأثير",
-      "استهداف احترافي ومتقدم للغاية للجماهير",
-      "اختبار جماهير مستهدفة متعددة للوصول للفئة الأفضل",
-      "تحسين ومراقبة يومية مستمرة للحملات لتقليل سعر النقرة",
-      "تحليل النتائج وأداء المنافسين في السوق للتميز",
-      "تقرير تفصيلي شامل للأداء مع توصيات استراتيجية"
+      "إدارة كاملة للحملة الإعلانية",
+      "إنشاء أكثر من إعلان واختبار الأداء",
+      "تصميمات احترافية متعددة",
+      "كتابة محتوى تسويقي احترافي",
+      "استهداف احترافي ومتقدم",
+      "اختبار عدة جماهير مستهدفة",
+      "تحسين يومي للحملات",
+      "تحليل النتائج والمنافسين",
+      "تقرير تفصيلي مع توصيات"
     ],
     ctaText: "احصل على الباقة الذهبية"
   },
   "Corporate Ads": {
     name: "باقة الشركات للإعلانات",
-    description: "مخصصة للشركات والعلامات التجارية التي تحتاج إلى إدارة إعلانية متقدمة ومستمرة لنمو ضخم.",
+    description: "مخصصة للشركات والعلامات التجارية التي تحتاج إلى إدارة إعلانية متقدمة ومستمرة.",
     features: [
-      "إدارة احترافية متكاملة لجميع الحملات الإعلانية والميزانيات",
-      "استراتيجية إعلانية مخصصة متكاملة متوافقة مع أهداف الشركة",
-      "إنشاء وإدارة عدة حملات إعلانية متزامنة على منصات مختلفة",
-      "اختبار مستمر وتطوير دائم للإعلانات والجماهير (A/B Testing)",
-      "نظام متقدم لإعادة استهداف العملاء وبناء جمهور مخصص",
-      "تحسين ومراقبة يومية لحظية للحملات لتحقيق أعلى كفاءة",
-      "تحليل تفصيلي للمنافسين وحركة السوق والاتجاهات",
-      "تقارير أسبوعية تفصيلية واضحة ومباشرة",
-      "جلسات استشارية تسويقية مستمرة طوال فترة الحملة",
-      "متابعة وتحليل دائم لتحقيق أعلى عائد على الإنفاق الإعلاني (ROAS)"
+      "إدارة احترافية متكاملة للحملات",
+      "استراتيجية إعلانية مخصصة",
+      "إنشاء وإدارة عدة حملات في الوقت نفسه",
+      "اختبار مستمر للإعلانات والجماهير",
+      "إعادة استهداف العملاء",
+      "تحسين يومي لتحقيق أفضل النتائج",
+      "تحليل المنافسين والسوق",
+      "تقارير أسبوعية مفصلة",
+      "استشارات تسويقية طوال فترة الحملة",
+      "متابعة مستمرة لتحقيق أعلى عائد على الإنفاق الإعلاني (ROAS)"
     ],
     ctaText: "اطلب باقة الشركات"
   },
@@ -96,136 +96,141 @@ export const ARABIC_PACKAGES: Record<string, {
     name: "الباقة الشهرية للسوشيال ميديا",
     description: "مناسبة للمشاريع الناشئة التي ترغب في بناء حضور احترافي على منصات التواصل الاجتماعي.",
     features: [
-      "صناعة وإنتاج 15 فيديو ريلز (Reels) احترافي",
-      "تصميم 30 منشوراً (Posts) بتصاميم إبداعية مميزة",
-      "إعداد وتصميم 20 ستوري (Stories) تفاعلية ونشطة",
-      "كتابة محتوى تسويقي جذاب واحترافي لكافة المنشورات",
-      "تصاميم متناسقة تماماً مع الهوية البصرية للعلامة التجارية",
-      "إدارة وإطلاق إعلان ممول واحد وتحديد الجمهور المستهدف",
-      "متابعة الحساب والرد على الرسائل والتعليقات والتقارير الشهيرة"
+      "15 ريلز احترافي",
+      "30 بوست بتصاميم إبداعية",
+      "20 ستوري تفاعلية",
+      "كتابة محتوى تسويقي احترافي",
+      "تصميم متوافق مع هوية العلامة التجارية",
+      "إدارة إعلان ممول واحد",
+      "إعداد الحملة الإعلانية وتحديد الجمهور المستهدف",
+      "متابعة الحساب وتقرير أداء شهري"
     ],
     ctaText: "ابدأ بالباقة الشهرية"
   },
   "Growth Social": {
     name: "باقة النمو للسوشيال ميديا",
-    description: "للشركات التي ترغب في زيادة الوصول والتفاعل وتحقيق نتائج مبيعات أفضل.",
+    description: "للشركات التي ترغب في زيادة الوصول والتفاعل وتحقيق نتائج أفضل.",
     features: [
-      "صناعة وإنتاج 20 فيديو ريلز (Reels) احترافي ومميز",
-      "تصميم 40 منشوراً (Posts) إبداعياً للمنصات",
-      "إعداد وتصميم 30 ستوري (Stories) تفاعلية شهرياً",
-      "كتابة محتوى تسويقي واحترافي بأسلوب مقنع وجميل",
-      "تصاميم احترافية متسقة تماماً مع الهوية البصرية للبراند",
-      "إعداد خطة وجدول محتوى شهري منظم مسبقاً",
-      "إدارة وإطلاق إعلانين ممولين وتحسين استهداف الجمهور",
-      "متابعة دورية مستمرة للحساب مع تقرير تحليلي شهري شامل وتوصيات"
+      "20 ريلز احترافي",
+      "40 بوست",
+      "30 ستوري",
+      "كتابة محتوى تسويقي احترافي",
+      "تصميمات متناسقة مع الهوية البصرية",
+      "خطة محتوى شهرية",
+      "إدارة إعلانين ممولين",
+      "تحسين الجمهور المستهدف ومتابعة أداء الحملات",
+      "متابعة دورية للحساب وتقرير تحليلي شهري مع توصيات"
     ],
     ctaText: "اختر باقة النمو"
   },
   "Pro Social": {
     name: "باقة الاحتراف للسوشيال ميديا",
-    description: "الخيار المثالي للعلامات التجارية التي تحتاج حضوراً قوياً واستراتيجية تسويق متكاملة.",
+    description: "الخيار المثالي للعلامات التجارية التي تحتاج إلى حضور قوي واستراتيجية تسويق متكاملة.",
     features: [
-      "صناعة وإنتاج 30 فيديو ريلز (Reels) احترافي عالي الجودة",
-      "تصميم 60 منشوراً (Posts) مبتكراً وإبداعياً شهرياً",
-      "إعداد وتصميم 45 ستوري (Stories) تفاعلية وجذابة للجمهور",
-      "كتابة محتوى إبداعي وتسويقي احترافي متقدم للغاية",
-      "تصاميم حصرية مبهرة وهوية بصرية موحدة متطورة",
-      "وضع خطة محتوى تفصيلية واستراتيجية نشر يومية مدروسة",
-      "إدارة وإطلاق 4 حملات إعلانية ممولة متكاملة وتحسين مستمر للنتائج",
-      "متابعة لحظية ومستمرة للحسابات مع تقارير أسبوعية تفصيلية واستشارة تسويقية"
+      "30 ريلز احترافي",
+      "60 بوست",
+      "45 ستوري",
+      "كتابة محتوى احترافي",
+      "تصميمات إبداعية وهوية بصرية موحدة",
+      "خطة محتوى واستراتيجية نشر",
+      "إدارة 4 حملات إعلانية",
+      "تحسين الحملات بشكل مستمر وإعادة استهداف العملاء",
+      "متابعة مستمرة وتقارير أسبوعية واستشارة تسويقية شهرية"
     ],
     ctaText: "احصل على باقة الاحتراف"
   },
   "Elite Social": {
     name: "الباقة المتكاملة للسوشيال ميديا",
-    description: "حل متكامل لإدارة العلامة التجارية بالكامل وتحقيق أعلى مستويات الانتشار والمبيعات.",
+    description: "حل متكامل لإدارة العلامة التجارية وتحقيق أعلى مستوى من النمو والانتشار.",
     features: [
-      "صناعة وإنتاج 40 فيديو ريلز (Reels) استثنائي بجودة فائقة",
-      "تصميم 80 منشوراً (Posts) إبداعياً مبتكراً شهرياً",
-      "إعداد وتصميم 60 ستوري (Stories) تفاعلية يومية",
-      "كتابة محتوى تسويقي ونصوص إبداعية بأسلوب قصصي وتفاعلي عالي الجودة",
-      "تصاميم متقدمة وحصرية جداً تسهم في تطوير الهوية البصرية وترقيتها",
-      "خطة تسويق ومحتوى شهرية متكاملة مبنية على تحليل أداء السوق",
-      "إدارة الحملات الإعلانية الممولة طوال الشهر مع اختبار وتحسين مستمر",
-      "متابعة يومية لحظية للحسابات والرسائل والتعليقات والرد على العملاء",
-      "تقارير أسبوعية وشهرية مفصلة واجتماعات دورية لتطوير الأداء"
+      "40 ريلز احترافي",
+      "80 بوست",
+      "60 ستوري",
+      "كتابة محتوى احترافي",
+      "تصميمات إبداعية متقدمة وبناء الهوية البصرية",
+      "خطة تسويق ومحتوى شهرية متكاملة",
+      "إدارة الإعلانات الممولة طوال الشهر",
+      "إنشاء واختبار عدة حملات وتحسين مستمر",
+      "تحليل المنافسين وإعادة استهداف العملاء",
+      "متابعة يومية وتقارير أسبوعية مفصلة",
+      "اجتماعات واستشارات تسويقية شهرية"
     ],
     ctaText: "اطلب الباقة المتكاملة"
   },
   // Web Category
   "Starter Web": {
     name: "باقة البداية للمواقع",
-    description: "خيارك الأفضل لتبدأ عملك وتثبت وجودك على شبكة الإنترنت بصفحة هبوط احترافية وسريعة.",
+    description: "مناسبة للأفراد والمشاريع الصغيرة.",
     features: [
-      "تصميم صفحة هبوط واحدة (Landing Page) متكاملة ومحفزة للشراء",
-      "تصميم متجاوب ومتسق تماماً مع الجوال والأجهزة اللوحية والكمبيوتر",
-      "عرض خدماتك أو منتجاتك بشكل احترافي وجذاب ومنظم",
-      "نموذج تواصل مباشر وبسيط لسهولة استقبال طلبات الزوار",
-      "سرعة تحميل ممتازة لضمان أفضل تجربة للمستخدم وعدم خسارة الزوار",
-      "ربط مباشر وسريع بحسابات التواصل الاجتماعي ورقم الواتساب الخاص بك",
-      "تسليم سريع ومضمون للموقع خلال أيام قليلة فقط"
+      "تصميم صفحة واحدة (Landing Page)",
+      "تصميم احترافي متجاوب (موبايل + كمبيوتر)",
+      "عرض الخدمات أو المنتج",
+      "نموذج تواصل بسيط",
+      "سرعة تحميل جيدة",
+      "ربط واتساب أو وسائل التواصل",
+      "تسليم خلال أيام قليلة"
     ],
     ctaText: "اطلب موقع البداية"
   },
   "Growth Web": {
     name: "باقة النمو للمواقع",
-    description: "للمشاريع الناشئة والشركات التي تبحث عن موقع تعريفي متكامل ومتعدد الصفحات.",
+    description: "للمشاريع الناشئة والمتاجر الصغيرة.",
     features: [
-      "موقع متكامل يصل إلى 5 صفحات رئيسية وفرعية",
-      "تصميم عصري وجذاب ومخصص لخدماتك",
-      "تحسين تجربة وواجهة المستخدم لسهولة التصفح",
-      "نموذج اتصال متطور لجمع بيانات العملاء",
-      "تهيئة أساسية لمحركات البحث (SEO)",
-      "ربط كامل لمنصات التواصل الاجتماعي بالصفحات",
-      "أداء قوي وسرعة استجابة عالية للموقع"
+      "حتى 5 صفحات (الرئيسية – خدمات – من نحن – تواصل – معرض)",
+      "تصميم احترافي كامل",
+      "تحسين تجربة المستخدم (UI/UX)",
+      "نموذج تواصل متقدم",
+      "تحسين SEO أساسي",
+      "ربط السوشيال ميديا",
+      "سرعة أداء محسّنة"
     ],
     ctaText: "اطلب موقع النمو"
   },
   "Business Web": {
     name: "باقة الأعمال للمواقع",
-    description: "الموقع الأنسب للمتاجر الإلكترونية والشركات المتوسطة لزيادة المبيعات.",
+    description: "للمتاجر والشركات المتوسطة.",
     features: [
-      "تصميم وتطوير موقع متكامل يصل إلى 10 صفحات",
-      "تصميم مخصص بالكامل يعكس الهوية البصرية لعلامتك التجارية",
-      "لوحة تحكم مبسطة لإدارة وإضافة المحتوى والخدمات",
-      "صفحات تفصيلية منسقة لكل خدمة تقدمها",
-      "تهيئة متطورة لمحركات البحث للظهور في النتائج الأولى",
-      "ربط إحصائيات جوجل ومراقبة سلوك الزوار",
-      "حماية أساسية للموقع وتأمين البيانات",
-      "أداء فائق وسرعة تشغيل قياسية"
+      "حتى 10 صفحات",
+      "تصميم مخصص حسب الهوية",
+      "لوحة إدارة محتوى بسيطة (اختياري)",
+      "صفحة خدمات مفصلة",
+      "تحسين SEO متقدم",
+      "ربط Google Analytics",
+      "حماية أساسية للموقع",
+      "أداء عالي وسرعة ممتازة"
     ],
     ctaText: "اطلب موقع الأعمال"
   },
   "Pro Web": {
     name: "باقة الاحتراف للمواقع",
-    description: "للشركات الكبرى والمشاريع المعقدة التي تحتاج لوظائف مخصصة ولوحة تحكم متكاملة.",
+    description: "للمشاريع الكبيرة والشركات.",
     features: [
-      "موقع متكامل ومترابط احترافي بالكامل",
-      "تصميم UI/UX حصري ومبتكر غير مكرر",
-      "نظام إدارة محتوى كامل لإدارة كل أجزاء الموقع",
-      "عدد صفحات غير محدود لتغطية كافة الأقسام",
-      "تهيئة احترافية كاملة لمحركات البحث وكتابة أكواد متوافقة",
-      "تأمين وحماية قوية للموقع ضد الثغرات والقرصنة",
-      "تحسين شامل وسرعة فائقة تحت أحمال الزوار الكبيرة",
-      "دعم فني وصيانة مجانية لمدة شهر بعد التسليم"
+      "موقع احترافي متكامل",
+      "تصميم UI/UX مخصص بالكامل",
+      "نظام إدارة محتوى (CMS)",
+      "صفحات غير محدودة تقريباً حسب الحاجة",
+      "SEO احترافي متقدم",
+      "حماية قوية للموقع",
+      "تحسين سرعة وأداء عالي جداً",
+      "دعم فني لمدة شهر"
     ],
     ctaText: "اطلب موقع الاحتراف"
   },
   "Elite Web": {
-    name: "الباقة النخبوية للمواقع",
-    description: "الحل الرقمي الأقوى والأشمل للشركات الكبرى والعلامات التجارية الرائدة.",
+    name: "الباقة المتكاملة للمواقع",
+    description: "حل رقمي كامل للشركات والعلامات التجارية.",
     features: [
-      "موقع إلكتروني أو متجر رقمي متكامل ومتقدم",
-      "تصميم وتطوير برمجي خاص ومبتكر (Bespoke Development)",
-      "لوحة تحكم متطورة ومخصصة لإدارة العمليات والمحتوى",
-      "تفعيل متجر إلكتروني شامل مع سلة شراء متطورة",
-      "نظام إدارة وتسيير متكامل للموقع والطلبات",
-      "أقوى استراتيجيات التهيئة والتحسين لمحركات البحث",
-      "ربط وتكامل بوابات الدفع الإلكتروني المتنوعة",
-      "دعم فني وصيانة برمجية شاملة لمدة شهر كامل",
-      "جلسات استشارية لتطوير وتوسيع المشروع باستمرار"
+      "موقع متكامل (تجاري أو شركة أو متجر)",
+      "تصميم وبرمجة مخصصة بالكامل",
+      "لوحة تحكم متقدمة",
+      "إمكانية إضافة متجر إلكتروني",
+      "نظام إدارة كامل",
+      "SEO احترافي قوي جداً",
+      "ربط الدفع الإلكتروني (حسب الطلب)",
+      "دعم وصيانة شهر كامل",
+      "استشارات تطوير المشروع"
     ],
-    ctaText: "اطلب الموقع النخبوي"
+    ctaText: "اطلب الباقة المتكاملة"
   }
 };
 
@@ -447,11 +452,12 @@ export const PRICING_PACKAGES = {
       period: "",
       description: "Ideal for small businesses and first-time advertisers.",
       features: [
-        "1 Ad Campaign Setup",
-        "Professional Audience Targeting",
-        "Ad Copy & Creative Concept Writing",
-        "5-Day Campaign Monitoring",
-        "Brief Performance Report"
+        "Full Ad Campaign Setup & Launch",
+        "Professional Ad Design",
+        "Engaging Ad Copywriting",
+        "Precise Targeting (City, Country, Age, Gender, Interests)",
+        "Campaign Performance Monitoring",
+        "Brief Summary Report After Campaign"
       ],
       isPopular: false,
       ctaText: "Start with Starter Ads",
@@ -461,14 +467,15 @@ export const PRICING_PACKAGES = {
       name: "Growth Ads",
       price: "200 ₪",
       period: "",
-      description: "Grow your customer base with clear, measurable results.",
+      description: "Grow your reach and engagement with your target audience.",
       features: [
-        "Up to 2 Ad Campaigns",
-        "Professional Audience Targeting",
+        "Professional Campaign Management",
+        "Professional Ad Design",
+        "Professional Ad Copywriting",
+        "Advanced Precise Targeting",
         "Campaign Optimization During Runtime",
-        "A/B Testing (Multiple Ad Versions)",
-        "7-Day Follow-Up Monitoring",
-        "Results Report & Recommendations"
+        "Periodic Results Monitoring",
+        "Performance Report with Improvement Recommendations"
       ],
       isPopular: false,
       ctaText: "Choose Growth Ads",
@@ -478,15 +485,16 @@ export const PRICING_PACKAGES = {
       name: "Pro Ads",
       price: "350 ₪",
       period: "",
-      description: "For businesses looking for better results and client acquisition.",
+      description: "For businesses looking for better results and more customers.",
       features: [
         "Full Professional Campaign Management",
-        "Creative Ad Designs",
+        "Premium Ad Designs",
         "Professional Marketing Copywriting",
-        "Advanced Targeting (Interests & Behavior)",
-        "Retargeting of Potential Customers",
-        "Continuous Performance Optimization",
-        "Detailed Performance Analysis & Reports"
+        "Advanced Targeting by Interests & Behavior",
+        "Retargeting of Potential Customers (when data available)",
+        "Continuous Campaign Optimization",
+        "Results Analysis",
+        "Comprehensive Professional Report"
       ],
       isPopular: true,
       ctaText: "Choose Pro Ads",
@@ -496,15 +504,15 @@ export const PRICING_PACKAGES = {
       name: "Gold Ads",
       price: "500 ₪",
       period: "",
-      description: "Full management solution for advertising campaigns.",
+      description: "Complete solution for managing campaigns and achieving best performance.",
       features: [
         "Complete Advertising Campaign Management",
         "Create Multiple Ads & Test Performance",
         "Multiple Professional Ad Designs",
         "Professional Marketing Copywriting",
         "Advanced Targeting & Multi-Audience Testing",
-        "Daily Performance Optimization",
-        "Competitor & Results Analysis",
+        "Daily Campaign Optimization",
+        "Results & Competitor Analysis",
         "Detailed Report with Recommendations"
       ],
       isPopular: false,
@@ -515,17 +523,18 @@ export const PRICING_PACKAGES = {
       name: "Corporate Ads",
       price: "750 ₪",
       period: "",
-      description: "For corporate brands needing advanced, continuous advertising.",
+      description: "Dedicated to companies needing advanced and continuous ad management.",
       features: [
-        "Full Corporate Campaign Management",
+        "Full Integrated Campaign Management",
         "Custom Advertising Strategy",
-        "Manage Multiple Campaigns Simultaneously",
+        "Create & Manage Multiple Simultaneous Campaigns",
         "Continuous Ad & Audience Testing",
-        "Advanced Retargeting & Optimization",
+        "Customer Retargeting",
+        "Daily Optimization for Best Results",
         "Competitor & Market Analysis",
-        "Weekly Detailed Reports",
-        "Consultations Throughout Campaign",
-        "Maximized ROAS Optimization"
+        "Detailed Weekly Reports",
+        "Marketing Consultations Throughout Campaign",
+        "Continuous Monitoring for Highest ROAS"
       ],
       isPopular: false,
       ctaText: "Get Corporate Ads",
@@ -537,15 +546,16 @@ export const PRICING_PACKAGES = {
       name: "Starter Social",
       price: "$225",
       period: "/month",
-      description: "Ideal for startups building a professional presence.",
+      description: "Ideal for startups building a professional presence on social media.",
       features: [
         "15 Professional Reels",
         "30 Creative Designed Posts",
         "20 Interactive Stories",
         "Professional Marketing Copywriting",
-        "Brand Identity Matching Layouts",
+        "Brand Identity Matching Designs",
         "1 Paid Ad Campaign Management",
-        "Weekly Account Monitoring & Monthly Report"
+        "Campaign Setup & Audience Targeting",
+        "Account Monitoring & Monthly Performance Report"
       ],
       isPopular: false,
       ctaText: "Get Starter Social",
@@ -555,16 +565,17 @@ export const PRICING_PACKAGES = {
       name: "Growth Social",
       price: "$325",
       period: "/month",
-      description: "Boost reach, engagement, and conversion results.",
+      description: "For companies looking to increase reach, engagement, and better results.",
       features: [
         "20 Professional Reels",
         "40 Posts per Month",
         "30 Stories per Month",
         "Professional Marketing Copywriting",
-        "Consistent Visual Brand Identity",
+        "Consistent Visual Brand Identity Designs",
         "Monthly Content Plan",
         "2 Paid Ad Campaigns Management",
-        "Periodic Account Monitoring & Monthly Report"
+        "Audience Targeting Optimization & Campaign Monitoring",
+        "Periodic Account Monitoring & Monthly Analytical Report with Recommendations"
       ],
       isPopular: false,
       ctaText: "Choose Growth Social",
@@ -574,16 +585,17 @@ export const PRICING_PACKAGES = {
       name: "Pro Social",
       price: "$450",
       period: "/month",
-      description: "Ideal for brands wanting a powerful presence and strategy.",
+      description: "The ideal choice for brands needing a strong presence and integrated marketing strategy.",
       features: [
         "30 Professional Reels",
         "60 Posts per Month",
         "45 Stories per Month",
         "Professional Marketing Copywriting",
-        "Creative Designs & Unified Identity",
-        "Monthly Content Plan & Strategy",
+        "Creative Designs & Unified Visual Identity",
+        "Content Plan & Publishing Strategy",
         "4 Paid Ad Campaigns Management",
-        "Constant Monitoring & Weekly Reports"
+        "Continuous Campaign Optimization & Customer Retargeting",
+        "Constant Monitoring, Weekly Reports & Monthly Marketing Consultation"
       ],
       isPopular: true,
       ctaText: "Get Pro Social",
@@ -593,16 +605,19 @@ export const PRICING_PACKAGES = {
       name: "Elite Social",
       price: "$650",
       period: "/month",
-      description: "Complete brand management and ultimate growth.",
+      description: "Complete solution for brand management and highest level of growth.",
       features: [
         "40 Professional Reels",
         "80 Posts per Month",
         "60 Stories per Month",
-        "Advanced Creative Designs",
-        "Visual Brand Identity Building",
-        "Complete Marketing & Content Strategy",
-        "Continuous Paid Ads Management",
-        "Daily Monitoring & Weekly Reports"
+        "Professional Marketing Copywriting",
+        "Advanced Creative Designs & Visual Identity Building",
+        "Complete Monthly Marketing & Content Plan",
+        "Full-Month Paid Ads Management",
+        "Create & Test Multiple Campaigns with Continuous Optimization",
+        "Competitor Analysis & Customer Retargeting",
+        "Daily Monitoring & Detailed Weekly Reports",
+        "Monthly Meetings & Marketing Consultations"
       ],
       isPopular: false,
       ctaText: "Get Elite Social",
@@ -614,7 +629,7 @@ export const PRICING_PACKAGES = {
       name: "Starter Web",
       price: "$199",
       period: "One-time",
-      description: "Ideal for individuals and small businesses getting online.",
+      description: "Ideal for individuals and small businesses.",
       features: [
         "1-Page Landing Page Design",
         "Professional Responsive Design (Mobile + Desktop)",
@@ -632,10 +647,10 @@ export const PRICING_PACKAGES = {
       name: "Growth Web",
       price: "$349",
       period: "One-time",
-      description: "For startups and small online stores.",
+      description: "For startups and small stores.",
       features: [
         "Up to 5 Pages (Home, Services, About, Contact, Portfolio)",
-        "Professional Full Design",
+        "Full Professional Design",
         "UI/UX Experience Optimization",
         "Advanced Contact Form",
         "Basic SEO Optimization",
@@ -677,7 +692,7 @@ export const PRICING_PACKAGES = {
         "Unlimited Pages (As Needed)",
         "Advanced Professional SEO",
         "Strong Website Security",
-        "High Performance Optimization",
+        "High Speed & Performance Optimization",
         "1 Month Technical Support"
       ],
       isPopular: false,
@@ -686,14 +701,14 @@ export const PRICING_PACKAGES = {
     },
     {
       name: "Elite Web",
-      price: "$1499",
+      price: "$1,499",
       period: "One-time",
       description: "Complete digital solution for companies and brands.",
       features: [
         "Full Website (Commercial, Company, or Store)",
         "Fully Custom Design & Development",
         "Advanced Control Panel",
-        "Optional E-Commerce Store",
+        "Optional E-Commerce Store Integration",
         "Complete Management System",
         "Powerful Professional SEO",
         "Payment Gateway Integration (On Request)",
